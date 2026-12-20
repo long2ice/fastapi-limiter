@@ -1,7 +1,7 @@
 # fastapi-limiter
 
 [![pypi](https://img.shields.io/pypi/v/fastapi-limiter.svg?style=flat)](https://pypi.python.org/pypi/fastapi-limiter)
-[![license](https://img.shields.io/github/license/long2ice/fastapi-limiter)](https://github.com/long2ice/fastapi-limiter/blob/master/LICENCE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/long2ice/fastapi-limiter/blob/main/LICENSE)
 [![workflows](https://github.com/long2ice/fastapi-limiter/workflows/pypi/badge.svg)](https://github.com/long2ice/fastapi-limiter/actions?query=workflow:pypi)
 [![workflows](https://github.com/long2ice/fastapi-limiter/workflows/ci/badge.svg)](https://github.com/long2ice/fastapi-limiter/actions?query=workflow:ci)
 
@@ -216,4 +216,4 @@ async def root():
 ---
 ## License
 This project is licensed under the
-[Apache-2.0](https://github.com/long2ice/fastapi-limiter/blob/master/LICENCE) License.
+[MITNC-1.0](https://github.com/long2ice/fastapi-limiter/blob/main/LICENSE) License.
