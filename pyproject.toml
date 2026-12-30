@@ -5,7 +5,7 @@ description = "A request rate limiter for fastapi"
 authors = [{ name = "long2ice", email = "long2ice@gmail.com" }]
 requires-python = ">=3.9,<4"
 readme = "README.md"
-license = "LicenseRef-MITNC-1.0"
+license = "LicenseRef-MITNC-1.1"
 license-files = ["LICENSE"]
 keywords = ["fastapi", "limiter"]
 classifiers = [
